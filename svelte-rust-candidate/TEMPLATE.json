@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-wirausaha-os",
+  "slug": "wirausaha-os",
+  "foreignSlug": "personal-brand-os",
+  "title": "Wirausaha OS",
+  "baseMainSha": "0d923daabf0bcdee3e22cf3048bcc2a03f7e6f1e",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "f5aa01bd696af7b514151a6d863923aad90565b7",
+  "repositoryId": 1256522024
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "wirausaha-os",
+  "title": "Wirausaha OS",
+  "sourceRepo": "https://github.com/rahmanef63/template-wirausaha-os",
+  "sourceCommit": "0d923daabf0bcdee3e22cf3048bcc2a03f7e6f1e",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://wirausaha-os.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=wirausaha-os"
+  },
+  "schemaTables": {
+    "v1Count": 15,
+    "uncoveredCount": 6,
+    "v2TotalCount": 21,
+    "v1Tables": [
+      "wirausahaBusinesses",
+      "wirausahaProducts",
+      "wirausahaOrders",
+      "wirausahaCustomers",
+      "wirausahaFinance",
+      "wirausahaStaff",
+      "wirausahaCatalog",
+      "wirausahaStores",
+      "wirausahaJournal",
+      "wirausahaReviews",
+      "wirausahaPromotions",
+      "wirausahaSuppliers",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "subscribers",
+      "wirausahaLeads",
+      "comment_threads",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ]
+  },
+  "paymentFeature": true,
+  "releaseState": "local-staging-prep-only"
+}
